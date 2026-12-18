@@ -19,6 +19,7 @@ A curated list of papers on the **science of multi-agent systems**: how LLM agen
 | **Agensh: Scaling Organizational Intelligence to 1,024 Agents** (Zhan, Song, Dong, Huang, Lian, Xia, Wei) | arXiv 2026 | [paper](https://arxiv.org/abs/2609.26781) / [code](https://github.com/microsoft/Agensh) / [project](https://aka.ms/Agensh) |
 | **Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence** (Song, Zhan, Dong, et al.) | arXiv 2026 | [paper](https://arxiv.org/abs/2612.26966) / [code](https://github.com/microsoft/Agensh) / [project](https://aka.ms/Agensh-v1-5) |
 | **Towards a Science of Scaling Agent Systems** (Kim, Gu, Park, et al.) | arXiv 2025 | [paper](https://arxiv.org/abs/2512.08296) |
+| **NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning** (Lu, Fang, Zhong, Ma) | STAI-X 2026 | [paper](https://arxiv.org/abs/2605.16757) / [code](https://github.com/haoranlustat/NeuroMAS) |
 
 ### Decentralized coordination and shared context
 
